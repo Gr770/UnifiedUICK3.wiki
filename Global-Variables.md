@@ -134,13 +134,35 @@ And of course the different sections can be accessed by replacing IsShown with t
 
 **In My Honest Opinion:** `IMHO_is_loaded`
 
-**Community Name Packs:** `CNP_loaded`
-
 **Custom Title Form of Address:** `CTFA_vanity_title_0`
 
 **Biography:** `chronicle_mod_version`
 
 **Inherichance:** `Inherichance_is_loaded`
+
+**Fullscreen Barbershop:** `FSB_is_loaded`
+
+**Catholic Trinity:** `Trinity_is_loaded`
+
+**Custom Title Form of Address:** `CTFA_is_loaded`
+
+**Separate Name and Title - IE:** `SNAT_is_loaded`
+
+**Enhanced Dynasty Tree Viewer:** `EDT_is_loaded`
+
+**Loyal To A Fault:** `LTAF_is_loaded`
+
+**Governments +:** `Gov_is_loaded`
+
+**Sinews of War:** `SoW_is_loaded`
+
+**Advanced Character Search:** `mod_acs_active`
+
+**Show Me Your Court:** `SMYCP_is_loaded`
+
+**Show Me Your Council:** `SMYC_is_loaded`
+
+**Dynamic Theme Selector:** `DUIT_is_loaded`
 
 Special Requirements
 
