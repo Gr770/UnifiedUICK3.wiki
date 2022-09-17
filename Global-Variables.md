@@ -43,7 +43,13 @@ Perfect! Now all you'll need to do is let the UNIUI Team know what is your varia
 
 # Using Global Vars for UI
 
-For using the global vars from other mods in your own unique gui files, you'll want to set up a scripted gui and or scripted triggers.
+The Simplest way to detect a mod via UI is using `visible = "[GetGlobalVariable('<mod>_is_loaded').IsSet]"`
+
+
+
+
+
+For more complex functions, you'll want to set up a scripted gui and or scripted triggers.
 In this example we'll be using sgui. Create a unique file under `common/scripted_guis` with UTF-8 BOM.
 
 For simplicity we will want to call our sgui something like `<mod>_is_loaded_sgui`
