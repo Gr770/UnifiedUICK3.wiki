@@ -193,8 +193,6 @@ namespace = <your_mod_name>_error_suppression
   trigger = {
     exists = global_var:<your_mod_name>_is_loaded
   }
-  effect = {
-  }
 }
 ```
 
