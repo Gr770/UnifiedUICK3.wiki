@@ -189,6 +189,7 @@ namespace = <your_mod_name>_error_suppression
 
 <your_mod_name>_error_suppression.0001 = {
   hidden = yes
+  orphan = yes
   trigger = {
     exists = global_var:<your_mod_name>_is_loaded
   }
@@ -198,3 +199,5 @@ namespace = <your_mod_name>_error_suppression
 ```
 
 With this, the game will consider the variable as being used, and will stop throwing that error everytime your mod is loaded without UniUI.
+`orphan = yes` also prevents the event itself from throwing an "is orphaned" error.
+
