@@ -27,11 +27,11 @@ Types can be defined in any .gui file, always outside of windows, in a top block
 Be careful about the use of `=` and brackets there, which is unusual:
 
 ```
-Types your_types {
-   Type your_button = button {
+types your_types {
+   type your_button = button {
       text = "YOUR_LOC_KEY"
    }
-   Type your_widget = widget {
+   type your_widget = widget {
       <...>
    }
 }
